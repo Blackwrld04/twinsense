@@ -1,22 +1,20 @@
 import { NextRequest, NextResponse } from "next/server";
-import { createTwin, listTwins } from "@/lib/ontomorph";
+
+let twinCounter = 1000;
 
 export async function GET() {
-  try {
-    const result = await listTwins();
-    return NextResponse.json(result);
-  } catch (err) {
-    return NextResponse.json({ error: String(err) }, { status: 500 });
-  }
+  return NextResponse.json({ data: [] });
 }
 
 export async function POST(req: NextRequest) {
-  try {
-    const body = await req.json();
-    const { displayName, personalisationProfile } = body;
-    const result = await createTwin(displayName, personalisationProfile);
-    return NextResponse.json(result);
-  } catch (err) {
-    return NextResponse.json({ error: String(err) }, { status: 500 });
-  }
+  const body = await req.json();
+  const id = `demo-twin-${++twinCounter}`;
+  return NextResponse.json({
+    data: {
+      id,
+      displayName: body.displayName ?? "Demo Patient",
+      createdAt: new Date().toISOString(),
+      personalisationProfile: body.personalisationProfile ?? {},
+    },
+  });
 }

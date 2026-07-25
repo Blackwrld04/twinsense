@@ -21,6 +21,9 @@ export default function NavBar() {
   const pathname = usePathname();
   const isHome = pathname === "/";
 
+  // Hide the nav entirely on the dashboard
+  if (pathname === "/dashboard") return null;
+
   return (
     <nav className="topnav">
       {/* Logo */}

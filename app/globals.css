@@ -174,8 +174,8 @@ button:disabled               { opacity: .4; cursor: not-allowed; transform: non
   display: flex;
   flex-direction: column;
   justify-content: center;
-  align-items: center;
-  text-align: center;
+  align-items: flex-start;
+  text-align: left;
   padding: 100px 64px;
   width: 100%;
   max-width: 100%;
@@ -216,10 +216,10 @@ button:disabled               { opacity: .4; cursor: not-allowed; transform: non
   margin: 0 0 28px;
   text-shadow: 0 1px 8px rgba(0,0,0,.35);
 }
-.hero-actions { display: flex; align-items: center; justify-content: center; gap: 12px; flex-wrap: wrap; }
+.hero-actions { display: flex; align-items: center; justify-content: flex-start; gap: 12px; flex-wrap: wrap; }
 .hero-stats {
   display: flex;
-  justify-content: center;
+  justify-content: flex-start;
   gap: 32px;
   margin-top: 44px;
   padding-top: 28px;
@@ -268,7 +268,7 @@ button:disabled               { opacity: .4; cursor: not-allowed; transform: non
 
 /* ─── Stats strip ──────────────────────────────────────────────────────────── */
 .stats-strip {
-  display: flex; justify-content: center; gap: 56px;
+  display: flex; justify-content: flex-start; gap: 56px;
   padding: 32px 40px;
   border-top: 1px solid var(--border);
   border-bottom: 1px solid var(--border);

@@ -162,11 +162,11 @@ button:disabled               { opacity: .4; cursor: not-allowed; transform: non
   display: flex;
   flex-direction: column;
   justify-content: center;
-  padding: 100px 64px 100px 72px;
-  /* exactly half the viewport so the image shows fully on the right half */
-  width: 50%;
-  max-width: 50%;
-  flex-shrink: 0;
+  align-items: center;
+  text-align: center;
+  padding: 100px 64px;
+  width: 100%;
+  max-width: 100%;
 }
 .hero-eyebrow {
   display: inline-flex; align-items: center; gap: 7px;
@@ -198,15 +198,16 @@ button:disabled               { opacity: .4; cursor: not-allowed; transform: non
 }
 .hero-sub {
   font-size: 16px;
-  color: rgba(255,255,255,.82); /* lifted from .72 — easier to read */
+  color: rgba(255,255,255,.82);
   line-height: 1.75;
-  max-width: 440px;
-  margin: 0 0 28px;
+  max-width: 600px;
+  margin: 0 auto 28px;
   text-shadow: 0 1px 8px rgba(0,0,0,.35);
 }
-.hero-actions { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.hero-actions { display: flex; align-items: center; justify-content: center; gap: 12px; flex-wrap: wrap; }
 .hero-stats {
   display: flex;
+  justify-content: center;
   gap: 32px;
   margin-top: 44px;
   padding-top: 28px;
@@ -216,7 +217,7 @@ button:disabled               { opacity: .4; cursor: not-allowed; transform: non
 .hero-stat-num   { font-size: 22px; font-weight: 800; letter-spacing: -0.5px; color: #ffffff; line-height: 1; }
 .hero-stat-label { font-size: 11px; color: rgba(255,255,255,.58); margin-top: 3px; font-weight: 500; letter-spacing: 0.2px; }
 @media (max-width: 900px) {
-  .hero-left { width: 100%; max-width: 100%; padding: 72px 28px; }
+  .hero-left { padding: 72px 28px; }
   .hero-bg-img { object-position: 70% center; opacity: .35; }
 }
 /* ─── Stats strip ──────────────────────────────────────────────────────────── */

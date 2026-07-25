@@ -102,12 +102,8 @@ export default function LandingPage() {
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img className="hero-bg-img" src="/hero-bg.jpg" alt="" aria-hidden="true" />
 
-        {/* Text overlay — left side */}
+        {/* Text overlay — centred */}
         <div className="hero-left">
-          <div className="hero-eyebrow">
-            <div className="dot" />
-            Watching · 1 twin · 7 vitals · live NEWS2 scoring
-          </div>
           <h1 className="hero-title">
             Continuous Sepsis<br />Surveillance via<br />Digital Twin State<br />Machines
           </h1>
@@ -116,7 +112,7 @@ export default function LandingPage() {
             scores deterioration with the NHS-validated NEWS2 algorithm, and fires
             server-side clinical alerts before a nurse has to piece it together at 3&nbsp;am.
           </p>
-          <div style={{ display: "flex", gap: 8, flexWrap: "wrap", marginBottom: 28 }}>
+          <div style={{ display: "flex", gap: 8, flexWrap: "wrap", marginBottom: 28, justifyContent: "center" }}>
             {[
               { label: "Deterministic CDSS",    bg: "rgba(23,184,151,.18)",  color: "#7ff8e2", border: "rgba(94,240,212,.35)" },
               { label: "LOINC Standardized",     bg: "rgba(59,130,212,.18)",  color: "#93c5fd", border: "rgba(59,130,212,.4)" },
